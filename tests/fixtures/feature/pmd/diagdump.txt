@@ -1,0 +1,40 @@
+=========================================================================
+[Start] Feature pmd Time : Mon Jan 05 09:59:00 2026  
+=========================================================================
+-------------------------------------------------------------------------
+[Start] Daemon pmd 
+-------------------------------------------------------------------------
+
+PMD Diag dump for interface 1/1/50:
+---------------------
+
+PMD Interface SM dump:
+---------------------
+
+Pluggable info for Interface 1/1/50:
+    connector                  = SFP_SR
+    connector_status           = supported
+    connector_status_reason    = An HPE pluggable module that is supported in this interface (0)
+    vendor_name                = FS
+    vendor_oui                 = 00-00-00
+    vendor_part_number         = SFP-10GSR-85
+    vendor_serial_number       = CN00TEST02
+    proprietary_product_number = J9150D
+    proprietary_serial_number  = CN00TEST02
+    proprietary_part_number    = 1990-4635
+    module state               = ENABLED
+
+DOM thresholds
+    Tx Power high alarm threshold   = 3.1623
+    Tx Power low alarm threshold    = 0.1995
+    Tx Power high warning threshold = 1.5849
+    Tx Power low warning threshold  = 0.3981
+
+    Rx Power high alarm threshold   = 3.1623
+    Rx Power low alarm threshold    = 0.0234
+    Rx Power high warning threshold = 1.5849
+    Rx Power low warning threshold  = 0.0468
+
+-------------------------------------------------------------------------
+[End] Daemon pmd 
+-------------------------------------------------------------------------

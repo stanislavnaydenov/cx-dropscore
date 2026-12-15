@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Customer data must never be committed - keep real bundles in samples/ (ignored)
+samples/
+reports/
+support-files/
+*.tar.gz
+*.tgz
+*.zip
+showtech*.txt
+!tests/fixtures/*.txt
+
+# OS / editor
+.DS_Store
+.vscode/

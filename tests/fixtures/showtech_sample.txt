@@ -1,0 +1,644 @@
+====================================================
+Show Tech executed on Mon Jan 05 10:00:00 2026
+====================================================
+====================================================
+[Begin] Feature basic
+====================================================
+
+
+*********************************
+Command : show version
+*********************************
+-----------------------------------------------------------------------------
+ArubaOS-CX
+(c) Copyright 2017-2025 Hewlett Packard Enterprise Development LP
+-----------------------------------------------------------------------------
+Version      : ML.10.13.0001                                                 
+Active Image : primary                       
+
+*********************************
+Command : show interface dom
+*********************************
+----------------------------------------------------------------------------
+Port      Type             Lane     Temp  Voltage  Tx Bias Rx Power Tx Power
+                                     (C)      (V)     (mA)    (dBm)    (dBm)
+----------------------------------------------------------------------------
+1/1/49    10G-SR                   35.00     3.30     6.00    -3.50    -2.50 
+1/1/50    10G-SR                   35.00     3.30     6.00   -12.20    -2.50 
+1/1/51    1G-SX*                   25.00     3.30     5.00    -5.00    -6.00 
+1/1/52    10G-SR                   30.00     3.30     5.00   -14.00    -2.50 
+1/1/53    100G-SR4         1         n/a      n/a     6.50     0.00     1.00 
+                           2         n/a      n/a     6.50     0.10     1.00 
+                           3         n/a      n/a     6.50   -40.00     1.00 
+                           4         n/a      n/a     6.50     0.20     1.00 
+1/1/54    100G-SR4         1         n/a      n/a     0.00    -0.50   -40.00 
+                           2         n/a      n/a     6.50     0.10     1.00 
+                           3         n/a      n/a     6.50    -0.50     1.00 
+                           4         n/a      n/a     6.50     0.00     1.00 
+1/1/55    10G-DAC3*                  n/a      n/a      n/a      n/a      n/a 
+
+*********************************
+Command : show interface
+*********************************
+
+Interface 1/1/1 is down 
+ Admin state is up
+ State information: Waiting for link
+ Link state: down for 3 days (since Fri Jan 02 09:00:00 CET 2026)
+ Link transitions: 120
+ Description: 
+ Persona: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:01 
+ MTU 1500 
+ Type 1GbT
+ Full-duplex 
+ qos trust dscp
+ Speed 0 Mb/s 
+ Auto-negotiation is on
+ Flow-control: off 
+ Error-control: off 
+ Rate collection interval: 300 seconds
+
+ Rate                               RX                   TX        Total (RX+TX)
+ ---------------- -------------------- -------------------- --------------------
+ Mbits / sec                      0.00                 0.00                 0.00
+ KPkts / sec                      0.00                 0.00                 0.00
+   Unicast                        0.00                 0.00                 0.00
+   Multicast                      0.00                 0.00                 0.00
+   Broadcast                      0.00                 0.00                 0.00
+ Utilization %                    0.00                 0.00                 0.00
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                      50000000            200000000            250000000
+   Unicast                    49800000            180000000            229800000
+   Multicast                    100000             12000000             12100000
+   Broadcast                    100000              8000000              8100000
+ Bytes                     30000000000         160000000000         190000000000
+ Jumbos                              0                  100                  100
+ Dropped                             0             20000000             20000000
+ Pause Frames                        0                    0                    0
+ Errors                          12000                    0                12000
+   CRC/FCS                        4000                  n/a                 4000
+   Collision                       n/a                    0                    0
+   Runts                          8000                  n/a                 8000
+   Giants                            0                  n/a                    0
+
+Interface 1/1/2 is up 
+ Admin state is up
+ Link state: up for 1 month (since Fri Dec 05 08:00:00 CET 2025)
+ Link transitions: 3
+ Description: 
+ Persona: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:02 
+ MTU 1500 
+ Type 1GbT
+ Full-duplex 
+ qos trust dscp
+ Speed 1000 Mb/s 
+ Auto-negotiation is on
+ Flow-control: off 
+ Error-control: off 
+ Rate collection interval: 300 seconds
+
+ Rate                               RX                   TX        Total (RX+TX)
+ ---------------- -------------------- -------------------- --------------------
+ Mbits / sec                     15.00                20.00                35.00
+ KPkts / sec                      1.50                 2.00                 3.50
+   Unicast                        1.40                 1.90                 3.30
+   Multicast                      0.05                 0.05                 0.10
+   Broadcast                      0.05                 0.05                 0.10
+ Utilization %                    1.50                 2.00                 3.50
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                       1000000              1000000              2000000
+   Unicast                      990000               990000              1980000
+   Multicast                      5000                 5000                10000
+   Broadcast                      5000                 5000                10000
+ Bytes                       800000000            800000000           1600000000
+ Jumbos                              0                    0                    0
+ Dropped                             0                    0                    0
+ Pause Frames                        0                    0                    0
+ Errors                              0                    0                    0
+   CRC/FCS                           0                  n/a                    0
+   Collision                       n/a                    0                    0
+   Runts                             0                  n/a                    0
+   Giants                            0                  n/a                    0
+
+Interface 1/1/3 is up 
+ Admin state is up
+ Link state: up for 1 month (since Fri Dec 05 08:00:00 CET 2025)
+ Link transitions: 4
+ Description: 
+ Persona: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:03 
+ MTU 1500 
+ Type 1GbT
+ Full-duplex 
+ qos trust dscp
+ Speed 1000 Mb/s 
+ Auto-negotiation is on
+ Flow-control: off 
+ Error-control: off 
+ Rate collection interval: 300 seconds
+
+ Rate                               RX                   TX        Total (RX+TX)
+ ---------------- -------------------- -------------------- --------------------
+ Mbits / sec                      0.00                 0.01                 0.01
+ KPkts / sec                      0.00                 0.01                 0.01
+   Unicast                        0.00                 0.00                 0.00
+   Multicast                      0.00                 0.00                 0.00
+   Broadcast                      0.00                 0.00                 0.00
+ Utilization %                    0.00                 0.00                 0.00
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                      15000000             90000000            105000000
+   Unicast                    14700000             17000000             31700000
+   Multicast                       300             50000000             50000300
+   Broadcast                    299700             23000000             23299700
+ Bytes                      3000000000          12000000000          15000000000
+ Jumbos                              0                  300                  300
+ Dropped                             0             30000000             30000000
+ Pause Frames                      200                    0                  200
+ Errors                          16000                    0                16000
+   CRC/FCS                        7000                  n/a                 7000
+   Collision                       n/a                    0                    0
+   Runts                          9000                  n/a                 9000
+   Giants                            0                  n/a                    0
+
+Interface 1/1/4 is up 
+ Admin state is up
+ Link state: up for 1 month (since Fri Dec 05 08:00:00 CET 2025)
+ Link transitions: 2
+ Description: Fileserver
+ Persona: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:04 
+ MTU 1500 
+ Type 1GbT
+ Full-duplex 
+ qos trust dscp
+ Speed 1000 Mb/s 
+ Auto-negotiation is on
+ Flow-control: off 
+ Error-control: off 
+ Rate collection interval: 300 seconds
+
+ Rate                               RX                   TX        Total (RX+TX)
+ ---------------- -------------------- -------------------- --------------------
+ Mbits / sec                    951.20               724.00              1675.20
+ KPkts / sec                     80.00                60.00               140.00
+   Unicast                       80.00                60.00               140.00
+   Multicast                      0.00                 0.00                 0.00
+   Broadcast                      0.00                 0.00                 0.00
+ Utilization %                   95.12                72.40                83.76
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                    1500000000            900000000           2400000000
+   Unicast                  1500000000            900000000           2400000000
+   Multicast                         0                    0                    0
+   Broadcast                         0                    0                    0
+ Bytes                   1500000000000        1200000000000        2700000000000
+ Jumbos                              0                    0                    0
+ Dropped                             0             19220500             19220500
+ Pause Frames                        0                    0                    0
+ Errors                              0                    0                    0
+   CRC/FCS                           0                  n/a                    0
+   Collision                       n/a                    0                    0
+   Runts                             0                  n/a                    0
+   Giants                            0                  n/a                    0
+
+Interface 1/1/49 is up 
+ Admin state is up
+ Link state: up for 1 month (since Fri Dec 05 08:00:00 CET 2025)
+ Link transitions: 2
+ Description: Uplink CORE-1 1/1/1
+ Persona: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:31 
+ MTU 1500 
+ Type 10G-SR / 10G SFP+ SR
+ Full-duplex 
+ qos trust dscp
+ Speed 10000 Mb/s 
+ Auto-negotiation is off
+ Flow-control: off 
+ Error-control: off 
+ Rate collection interval: 300 seconds
+
+ Rate                               RX                   TX        Total (RX+TX)
+ ---------------- -------------------- -------------------- --------------------
+ Mbits / sec                      1.00                 0.50                 1.50
+ KPkts / sec                      0.10                 0.05                 0.15
+   Unicast                        0.05                 0.03                 0.08
+   Multicast                      0.04                 0.01                 0.05
+   Broadcast                      0.01                 0.01                 0.02
+ Utilization %                    0.01                 0.01                 0.01
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                    3000000000            600000000           3600000000
+   Unicast                   800000000            580000000           1380000000
+   Multicast                1100000000             10000000           1110000000
+   Broadcast                1100000000             10000000           1110000000
+ Bytes                   1100000000000         270000000000         1370000000000
+ Jumbos                      140000000             50000000            190000000
+ Dropped                             0                    0                    0
+ Pause Frames                        0                    0                    0
+ Errors                              1                    0                    1
+   CRC/FCS                           1                  n/a                    1
+   Collision                       n/a                    0                    0
+   Runts                             0                  n/a                    0
+   Giants                            0                  n/a                    0
+
+Interface 1/1/50 is up 
+ Admin state is up
+ Link state: up for 1 month (since Fri Dec 05 08:00:00 CET 2025)
+ Link transitions: 3
+ Description: Uplink CORE-2 1/1/1
+ Persona: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:32 
+ MTU 1500 
+ Type 10G-SR / 10G SFP+ SR
+ Full-duplex 
+ qos trust dscp
+ Speed 10000 Mb/s 
+ Auto-negotiation is off
+ Flow-control: off 
+ Error-control: off 
+ Rate collection interval: 300 seconds
+
+ Rate                               RX                   TX        Total (RX+TX)
+ ---------------- -------------------- -------------------- --------------------
+ Mbits / sec                      2.00                 1.00                 3.00
+ KPkts / sec                      0.20                 0.10                 0.30
+   Unicast                        0.10                 0.08                 0.18
+   Multicast                      0.05                 0.01                 0.06
+   Broadcast                      0.05                 0.01                 0.06
+ Utilization %                    0.02                 0.01                 0.02
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                    4700000000           1000000000           5700000000
+   Unicast                  2000000000            980000000           2980000000
+   Multicast                1000000000              9000000           1009000000
+   Broadcast                1700000000             11000000           1711000000
+ Bytes                   2000000000000         470000000000         2470000000000
+ Jumbos                      570000000             60000000            630000000
+ Dropped                             0                    0                    0
+ Pause Frames                        0                    0                    0
+ Errors                              0                    0                    0
+   CRC/FCS                           0                  n/a                    0
+   Collision                       n/a                    0                    0
+   Runts                             0                  n/a                    0
+   Giants                            0                  n/a                    0
+
+Interface vlan1 is up 
+ Admin state is up
+ Description: 
+ Hardware: Ethernet, MAC Address: 02:00:00:00:00:00 
+ L3 Counters: Rx Disabled, Tx Disabled 
+
+Aggregate lag1 is up 
+ Admin state is up 
+ Description : 
+ MAC Address                 : 02:00:00:00:00:00 
+ Aggregated-interfaces       : 1/1/49 1/1/50 
+ Aggregation-key             : 1
+ Aggregate mode              : active 
+ Speed                       : 20000 Mb/s 
+ qos trust dscp
+ VLAN Mode: native-untagged
+ Native VLAN: 1
+ Allowed VLAN List: all
+ L3 Counters: Rx Disabled, Tx Disabled 
+
+ Statistic                          RX                   TX                Total
+ ---------------- -------------------- -------------------- --------------------
+ Packets                    7700000000           1600000000           9300000000
+   Unicast                  2800000000           1560000000           4360000000
+   Multicast                2100000000             19000000           2119000000
+   Broadcast                2800000000             21000000           2821000000
+ Bytes                   3100000000000         740000000000         3840000000000
+ Jumbos                      710000000            110000000            820000000
+ Dropped                             0                    0                    0
+ Pause Frames                        0                    0                    0
+ Errors                              1                    0                    1
+   CRC/FCS                           1                  n/a                    1
+   Collision                       n/a                    0                    0
+   Runts                             0                  n/a                    0
+   Giants                            0                  n/a                    0
+
+
+*********************************
+Command : show interface transceiver
+*********************************
+-------------------------------------------------------------------------
+Port      Type             Product          Serial           Part        
+                           Number           Number           Number      
+-------------------------------------------------------------------------
+1/1/49    10G-SR           J9150D           CN00TEST01       1990-4635
+1/1/50    10G-SR           J9150D           CN00TEST02       1990-4635
+1/1/51    1G-SX*           --               --               --
+1/1/52    10G-SR           J9150D           F2200000001      1990-4175
+1/1/53    100G-SR4         JL309A           CN00DUPL01       1990-4678
+1/1/54    100G-SR4         JL309A           CN00DUPL01       1990-4678
+
+* unsupported transceiver
+
+
+*********************************
+Command : show system
+*********************************
+Hostname               : LAB-ACCESS-01                 
+System Description     : "Access Switch"               
+System Contact         : ""
+System Location        : LAB                           
+
+Vendor                 : Aruba                         
+Product Name           : R8Q70A 6200M 48G CL4 PoE 4SFP+ Sw    
+Chassis Serial Nbr     : SG00TEST01                    
+Base MAC Address       : 020000-000000                 
+ArubaOS-CX Version     : ML.10.13.0001                 
+
+Time Zone              : UTC                           
+
+Up Time                : 20 weeks, 3 days, 4 hours, 10 minutes                       
+CPU Util (%)           : 5                             
+Memory Usage (%)       : 40                            
+====================================================
+[End] Feature basic
+====================================================
+
+====================================================
+[Begin] Feature interface
+====================================================
+
+
+*********************************
+Command : show interface extended
+*********************************
+-------------------------------------------------------------------
+
+Interface 1/1/1                                                           
+
+-------------------------------------------------------------------
+Statistics                                     Value               
+-------------------------------------------------------------------
+Dot3 In Pause Frames                           0 
+Dot3 Out Pause Frames                          0 
+Fe If In Discard Packets                       4000 
+Fe If Out Discard Packets                      0 
+RX Dropped                                     0 
+RX Packets                                     50000000 
+TX Dropped                                     20000000 
+TX Packets                                     200000000 
+
+-------------------------------------------------------------------
+Error-Statistics                               Value               
+-------------------------------------------------------------------
+Dot1d Base Port MTU Exceeded Discards          0 
+Dot3 Stats FCS Errors                          4000 
+Dot3 Stats Late Collisions                     0 
+Ethernet Stats Jabbers                         0 
+RX CRC Err                                     4000 
+RX Errors                                      12000 
+-------------------------------------------------------------------
+
+Interface 1/1/3                                                           
+
+-------------------------------------------------------------------
+Statistics                                     Value               
+-------------------------------------------------------------------
+Dot3 In Pause Frames                           200 
+Dot3 Out Pause Frames                          0 
+Fe If In Discard Packets                       50000 
+Fe If Out Discard Packets                      0 
+RX Dropped                                     0 
+RX Packets                                     15000000 
+TX Dropped                                     30000000 
+TX Packets                                     90000000 
+
+-------------------------------------------------------------------
+Error-Statistics                               Value               
+-------------------------------------------------------------------
+Dot1d Base Port MTU Exceeded Discards          1200 
+Dot3 Stats FCS Errors                          7000 
+Dot3 Stats Late Collisions                     37 
+Ethernet Stats Jabbers                         0 
+RX CRC Err                                     7000 
+RX Errors                                      16000 
+-------------------------------------------------------------------
+====================================================
+[End] Feature interface
+====================================================
+
+====================================================
+[Begin] Feature qos
+====================================================
+
+
+*********************************
+Command : show interface queues
+*********************************
+Interface 1/1/1 is down 
+ Admin state is up
+               Tx Bytes        Tx Packets          Tx Drops
+ Q0         80000000000          90000000            600000
+ Q1         75000000000         100000000            200000
+ Q2           500000000           5000000          19200000
+ Q3            10000000             50000                 0
+ Q4                   0                 0                 0
+ Q5                   0                 0                 0
+ Q6                   0                 0                 0
+ Q7           400000000           4950000                 0
+
+Interface 1/1/2 is up 
+ Admin state is up
+               Tx Bytes        Tx Packets          Tx Drops
+ Q0                   0                 0                 0
+ Q1           800000000           1000000                 0
+ Q2                   0                 0                 0
+ Q3                   0                 0                 0
+ Q4                   0                 0                 0
+ Q5                   0                 0                 0
+ Q6                   0                 0                 0
+ Q7                   0                 0                 0
+
+Interface 1/1/3 is up 
+ Admin state is up
+               Tx Bytes        Tx Packets          Tx Drops
+ Q0          3500000000          25000000            250000
+ Q1          4900000000          35000000           2600000
+ Q2          1700000000          14000000          19210000
+ Q3           160000000            540000           7940000
+ Q4                   0                 0                 0
+ Q5                   0                 0                 0
+ Q6              900000             14000                 0
+ Q7          1400000000          15446000                 0
+
+Interface 1/1/4 is up 
+ Admin state is up
+               Tx Bytes        Tx Packets          Tx Drops
+ Q0       1100000000000         800000000               500
+ Q1                   0                 0                 0
+ Q2        100000000000         100000000          19220000
+ Q3                   0                 0                 0
+ Q4                   0                 0                 0
+ Q5                   0                 0                 0
+ Q6                   0                 0                 0
+ Q7                   0                 0                 0
+====================================================
+[End] Feature qos
+====================================================
+
+====================================================
+[Begin] Feature copp
+====================================================
+
+
+*********************************
+Command : show copp-policy statistics
+*********************************
+Statistics for CoPP policy 'default':
+Totals:
+    packets passed   : 2574860000         packets dropped  : 244000600          
+Class: default
+    packets passed   : 2000000000         packets dropped  : 90000000           
+Class: arp-broadcast
+    packets passed   : 250000000          packets dropped  : 150000000          
+Class: dhcp
+    packets passed   : 44000000           packets dropped  : 4000000            
+Class: lacp
+    packets passed   : 860000             packets dropped  : 0                  
+Class: manageability
+    packets passed   : 270000000          packets dropped  : 600                
+Class: stp
+    packets passed   : 10000000           packets dropped  : 0                  
+
+*********************************
+Command : show copp-policy configuration commands
+*********************************
+copp-policy default
+    class arp-broadcast priority 2 rate 1250 burst 1250 
+    class dhcp priority 2 rate 750 burst 750 
+    class lacp priority 5 rate 2050 burst 2050 
+    class manageability priority 4 rate 4218 burst 4218 
+    class stp priority 6 rate 2000 burst 2000 
+    default-class priority 2 rate 4225 burst 528 
+apply copp-policy default
+====================================================
+[End] Feature copp
+====================================================
+
+====================================================
+[Begin] Feature xcvr
+====================================================
+
+
+*********************************
+Command : show interface transceiver
+*********************************
+Command [show interface transceiver] already executed under feature basic
+
+*********************************
+Command : show interface transceiver detail
+*********************************
+
+Transceiver in 1/1/49
+ Interface Name      : 1/1/49
+ Type                : 10G-SR / 10G SFP+ SR
+ Transceiver Status  : An HPE pluggable module that is supported in this interface
+ Diagnostic Support  : DOM
+ Product Number      : J9150D
+ Serial Number       : CN00TEST01
+ Part Number         : 1990-4635
+
+ Recent Alarms:
+
+Transceiver in 1/1/51
+ Interface Name      : 1/1/51
+ Type                : 1G-SX / FO-SX-850 (unsupported)
+ Transceiver Status  : A third-party pluggable module that is not fully supported in this interface, but is allowed because allow-unsupported-transceiver is configured
+ Diagnostic Support  : DOM
+ Connector Type      : LC
+ Wavelength          : 850nm
+ Vendor name         : FakeOptics
+ Vendor Part Number  : FO-SX-850
+ Vendor Part Revision: 2.0
+ Vendor Serial number: FO1234567890
+
+ Recent Alarms
+  Channel 1
+   Rx Power low alarm
+   Rx loss of signal
+
+
+*********************************
+Command : show interface dom
+*********************************
+Command [show interface dom] already executed under feature basic
+
+*********************************
+Command : diag interface transceiver all
+*********************************
+Transceiver in 1/1/49
+ Type: 10G-SR
+ HPID version: 50
+ HPID validation code: 1
+
+ Channel 1:
+  Tx Power: 0.5000mW
+  Tx Power low alarm threshold: 0.1995mW
+  Tx Power high alarm threshold: 3.1623mW
+  Tx Power low warning threshold: 0.3981mW
+  Tx Power high warning threshold: 1.5849mW
+  Rx Power: 0.4500mW
+  Rx Power high alarm threshold: 3.1623mW
+  Rx Power low alarm threshold: 0.0234mW
+  Rx Power high warning threshold: 1.5849mW
+  Rx Power low warning threshold: 0.0468mW
+
+  No errors reported for the Interface: 1/1/49 
+
+
+Pluggable info for Interface 1/1/49:
+    connector                  = SFP_SR
+    connector_status           = supported
+    connector_status_reason    = An HPE pluggable module that is supported in this interface (0)
+    vendor_name                = Ligent Photonics
+    vendor_oui                 = 00-00-00
+    vendor_part_number         = LP-SR-TEST
+    vendor_serial_number       = CN00TEST01
+    proprietary_product_number = J9150D
+    proprietary_serial_number  = CN00TEST01
+    proprietary_part_number    = 1990-4635
+
+Transceiver in 1/1/52
+ Type: 10G-SR
+ HPID version: 49
+ HPID validation code: 5
+
+ Channel 1:
+  Rx Power: 0.0398mW
+  Rx Power high alarm threshold: 3.1623mW
+  Rx Power low alarm threshold: 0.0234mW
+  Rx Power high warning threshold: 1.5849mW
+  Rx Power low warning threshold: 0.0468mW
+
+Pluggable info for Interface 1/1/52:
+    connector                  = SFP_SR
+    connector_status           = supported
+    connector_status_reason    = An HPE pluggable module that is supported in this interface (0)
+    vendor_name                = FLEXOPTIX
+    vendor_oui                 = 00-00-00
+    vendor_part_number         = P.8596.10
+    vendor_serial_number       = F2200000001
+    proprietary_product_number = J9150D
+    proprietary_serial_number  = F2200000001
+    proprietary_part_number    = 1990-4175
+
+====================================================
+[End] Feature xcvr
+====================================================
